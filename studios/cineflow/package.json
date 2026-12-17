@@ -1,12 +1,12 @@
 {
   "name": "dsh-studio-cineflow",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "CineFlow：电影节目发现、片源管理、播放续播与局域网投屏",
   "type": "module",
   "license": "MIT",
   "engines": {
     "node": ">=22",
-    "dsh": "0.2.1-rc.2 || >=0.2.2-rc.1 <0.2.2"
+    "dsh": "0.2.1-rc.2 || >=0.2.2-rc.1 <0.2.2 || >=0.3.0-rc.3 <0.3.1"
   },
   "main": "lib/index.js",
   "exports": {
@@ -46,9 +46,10 @@
       ]
     },
     "compatibility": {
-      "dsh": "0.2.1-rc.2",
+      "dsh": "0.3.0-rc.3",
       "dshReleases": {
-        "0.2.1-rc.2": "experimental"
+        "0.2.1-rc.2": "experimental",
+        "0.3.0-rc.3": "experimental"
       }
     }
   },
